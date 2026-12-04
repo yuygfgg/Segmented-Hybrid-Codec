@@ -19,8 +19,6 @@ The header records the sample rate, total stereo sample frames, input and output
 
 The SAME-L chunk carries per-channel integer residual means and binary16 quantizer offsets and steps. Rank coding orders each codebook by squared Euclidean distance, breaking ties by code index. Probability tables, model weights and normalization values are external to the bitstream. Changing any of them requires matching decoder configuration.
 
-This decoder accepts `SQN2` for SAME-L. To read a legacy `SQ01` file, use a decoder from before the static coder was removed.
-
 ## Signal path
 
 The encoder reads stereo audio at 48 kHz, duplicating mono and selecting the first two channels of multichannel input. It attenuates peaks above 0.98 before analysis. EfficientAT scores singing on two-second windows at half-second intervals. Hysteresis and minimum segment lengths select the coding mode.
