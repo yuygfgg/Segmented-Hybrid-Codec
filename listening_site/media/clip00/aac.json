@@ -1,0 +1,17 @@
+{
+  "hybridBytes": 91421,
+  "variants": [
+    {
+      "id": "xhe",
+      "label": "xHE-AAC · FDK",
+      "encoderBps": 34282,
+      "encodedBytes": 90043
+    },
+    {
+      "id": "hev2",
+      "label": "HE-AAC v2 · FDK",
+      "encoderBps": 35125,
+      "encodedBytes": 91421
+    }
+  ]
+}

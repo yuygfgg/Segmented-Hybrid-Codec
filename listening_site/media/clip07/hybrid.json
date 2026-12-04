@@ -1,0 +1,34 @@
+{
+  "sample_rate": 48000,
+  "total_samples": 960000,
+  "segments": [
+    {
+      "mode": "singing",
+      "audio_start": 0,
+      "audio_end": 749280,
+      "fade_in": 0,
+      "fade_out": 48000,
+      "st_frames": 392,
+      "chunks": {
+        "xhe": 0,
+        "st": 1
+      }
+    },
+    {
+      "mode": "non_singing",
+      "audio_start": 701280,
+      "audio_end": 960000,
+      "fade_in": 48000,
+      "fade_out": 0,
+      "st_frames": 136,
+      "same_frames": 59,
+      "chunks": {
+        "same": 2,
+        "st": 3
+      }
+    }
+  ],
+  "kbps": 36.546800000000005,
+  "total_bytes": 91367,
+  "mode": "auto"
+}

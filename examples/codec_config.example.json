@@ -1,0 +1,6 @@
+{
+  "same_l_config": "models/SAME-L/model_config.json",
+  "same_l_weights": "models/SAME-L/model.safetensors",
+  "st_model_dir": "models/SpectroStream",
+  "ffmpeg": "ffmpeg"
+}

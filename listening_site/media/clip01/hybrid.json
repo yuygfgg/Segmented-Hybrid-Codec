@@ -1,0 +1,21 @@
+{
+  "sample_rate": 48000,
+  "total_samples": 960000,
+  "segments": [
+    {
+      "mode": "singing",
+      "audio_start": 0,
+      "audio_end": 960000,
+      "fade_in": 0,
+      "fade_out": 0,
+      "st_frames": 501,
+      "chunks": {
+        "xhe": 0,
+        "st": 1
+      }
+    }
+  ],
+  "kbps": 33.2412,
+  "total_bytes": 83103,
+  "mode": "auto"
+}

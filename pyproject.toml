@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segmented-hybrid-codec"
+version = "0.1.0"
+description = "A 48 kHz stereo audio codec with separate singing and instrumental coding paths"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "soundfile"]
+
+[project.optional-dependencies]
+inference = [
+    "torch>=2.6",
+    "safetensors",
+    "jax",
+    "flax",
+    "sequence-layers==0.2",
+    "stable-audio-3 @ git+https://github.com/Stability-AI/stable-audio-3.git@4007b6f2987bcb760626c2b4ae3e3541753984e9",
+    "efficientat-infer @ git+https://github.com/openmirlab/efficientat-infer.git@b9e9610ea3de47c02788ca69675e58560a7019a0",
+    "bs-roformer-infer @ git+https://github.com/openmirlab/bs-roformer-infer.git@6e3143f42b20dfaf435fea2aa069b3f6b0f5ca51",
+]
+
+[project.scripts]
+shc-encode = "segmented_hybrid.encode:main"
+shc-decode = "segmented_hybrid.decode:main"
+
+[tool.setuptools.packages.find]
+include = ["segmented_hybrid", "segmented_hybrid.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+segmented_hybrid = ["assets/*.npz", "assets/*.json", "assets/*.pt", "vendor/LICENSE-*"]

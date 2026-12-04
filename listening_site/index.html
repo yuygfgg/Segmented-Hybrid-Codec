@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codec listening test</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="media/catalog.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <h1>Codec listening test</h1>
+  <label class="song">Song <select id="song"></select></label>
+  <label id="local" hidden>Choose the local media folder <input id="folder" type="file" webkitdirectory multiple></label>
+  <div class="transport">
+    <button id="play" type="button">Play</button>
+    <input id="seek" type="range" min="0" max="20" step="0.01" value="0" aria-label="Playback position">
+    <span id="clock">0:00 / 0:20</span>
+  </div>
+  <p id="status" role="status" aria-live="polite" hidden></p>
+  <div class="list-head"><p class="hint">Press 1–8 to switch. Space to play or pause.</p><span>Bitrate (kb/s)</span></div>
+  <div id="versions" role="group" aria-label="Codec versions"></div>
+  <details>
+    <summary>Measurements and downloads</summary>
+    <label><input id="match" type="checkbox" checked> Match loudness</label>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Version</th><th>Difference from Ours <small>kb/s</small></th><th>SI-SDR <small>dB</small></th><th>Loudness <small>LUFS</small></th><th>Download</th></tr></thead>
+        <tbody id="metrics"></tbody>
+      </table>
+    </div>
+    <p id="route"></p>
+  </details>
+</main>
+</body>
+</html>

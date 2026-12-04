@@ -1,0 +1,14 @@
+{
+  "st_rank": {
+    "train_clips": 30,
+    "rank_layers": 16,
+    "codebook": 1024,
+    "table_raw_bytes": 32768,
+    "table_zlib_bytes": 5732,
+    "smooth": 0.5
+  },
+  "same_qres": {
+    "pca_components": 16,
+    "rotations": 14999
+  }
+}

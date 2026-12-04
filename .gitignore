@@ -1,0 +1,32 @@
+# External models, local audio and toolchains
+/models/
+/data/
+/third_party/
+/codec.json
+/.aws/
+/.codex/
+/.agents/
+*.shc
+*.wav
+*.flac
+
+# Python and packaging
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.ruff_cache/
+
+# Source archive and intermediate listening test files
+/testdata.7z
+/listening_site/media/**
+!/listening_site/media/catalog.js
+!/listening_site/media/baselines.json
+!/listening_site/media/clip*/
+!/listening_site/media/clip*/*.flac
+!/listening_site/media/clip*/*.m4a
+!/listening_site/media/clip*/*.shc
+!/listening_site/media/clip*/*.json

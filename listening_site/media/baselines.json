@@ -1,0 +1,279 @@
+{
+  "clips": [
+    {
+      "id": "clip04",
+      "title": "Truths, Ironies, The Secret Lyrics",
+      "artist": "Merami · Foreground Eclipse",
+      "genre": "摇滚人声",
+      "spectrumColor": [
+        234,
+        186,
+        132
+      ],
+      "duration": 20.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "variants": [
+        {
+          "id": "ref",
+          "label": "参考原声",
+          "src": "media/clip04/ref.flac",
+          "kbps": null,
+          "rateSource": "reference",
+          "encodedBytes": null
+        },
+        {
+          "id": "spectrostream",
+          "label": "SpectroStream",
+          "src": "media/clip04/spectrostream.flac",
+          "kbps": 16,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "same",
+          "label": "SAME-L INT8",
+          "src": "media/clip04/same.flac",
+          "kbps": 22.53,
+          "rateSource": "manifest",
+          "encodedBytes": null
+        },
+        {
+          "id": "encodec",
+          "label": "EnCodec · 2 × 12 kb/s",
+          "src": "media/clip04/encodec.flac",
+          "kbps": 24,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "opus",
+          "label": "Opus",
+          "src": "media/clip04/opus.flac",
+          "kbps": 36.718,
+          "rateSource": "container",
+          "encodedBytes": 91795
+        }
+      ]
+    },
+    {
+      "id": "clip00",
+      "title": "Horizon",
+      "artist": "Nhato Remix · Amateras Records",
+      "genre": "电子器乐",
+      "spectrumColor": [
+        210,
+        235,
+        110
+      ],
+      "duration": 20.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "variants": [
+        {
+          "id": "ref",
+          "label": "参考原声",
+          "src": "media/clip00/ref.flac",
+          "kbps": null,
+          "rateSource": "reference",
+          "encodedBytes": null
+        },
+        {
+          "id": "spectrostream",
+          "label": "SpectroStream",
+          "src": "media/clip00/spectrostream.flac",
+          "kbps": 16,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "same",
+          "label": "SAME-L INT8",
+          "src": "media/clip00/same.flac",
+          "kbps": 22.53,
+          "rateSource": "manifest",
+          "encodedBytes": null
+        },
+        {
+          "id": "encodec",
+          "label": "EnCodec · 2 × 12 kb/s",
+          "src": "media/clip00/encodec.flac",
+          "kbps": 24,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "opus",
+          "label": "Opus",
+          "src": "media/clip00/opus.flac",
+          "kbps": 36.718,
+          "rateSource": "container",
+          "encodedBytes": 91795
+        }
+      ]
+    },
+    {
+      "id": "clip01",
+      "title": "AURORA",
+      "artist": "IRON ATTACK!",
+      "genre": "摇滚",
+      "spectrumColor": [
+        255,
+        160,
+        99
+      ],
+      "duration": 20.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "variants": [
+        {
+          "id": "ref",
+          "label": "参考原声",
+          "src": "media/clip01/ref.flac",
+          "kbps": null,
+          "rateSource": "reference",
+          "encodedBytes": null
+        },
+        {
+          "id": "spectrostream",
+          "label": "SpectroStream",
+          "src": "media/clip01/spectrostream.flac",
+          "kbps": 16,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "same",
+          "label": "SAME-L INT8",
+          "src": "media/clip01/same.flac",
+          "kbps": 22.53,
+          "rateSource": "manifest",
+          "encodedBytes": null
+        },
+        {
+          "id": "encodec",
+          "label": "EnCodec · 2 × 12 kb/s",
+          "src": "media/clip01/encodec.flac",
+          "kbps": 24,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "opus",
+          "label": "Opus",
+          "src": "media/clip01/opus.flac",
+          "kbps": 36.718,
+          "rateSource": "container",
+          "encodedBytes": 91795
+        }
+      ]
+    },
+    {
+      "id": "clip05",
+      "title": "恋愛サーキュレーション",
+      "artist": "Melodic Taste",
+      "genre": "管弦改编",
+      "spectrumColor": [
+        159,
+        191,
+        255
+      ],
+      "duration": 20.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "variants": [
+        {
+          "id": "ref",
+          "label": "参考原声",
+          "src": "media/clip05/ref.flac",
+          "kbps": null,
+          "rateSource": "reference",
+          "encodedBytes": null
+        },
+        {
+          "id": "spectrostream",
+          "label": "SpectroStream",
+          "src": "media/clip05/spectrostream.flac",
+          "kbps": 16,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "same",
+          "label": "SAME-L INT8",
+          "src": "media/clip05/same.flac",
+          "kbps": 22.53,
+          "rateSource": "manifest",
+          "encodedBytes": null
+        },
+        {
+          "id": "encodec",
+          "label": "EnCodec · 2 × 12 kb/s",
+          "src": "media/clip05/encodec.flac",
+          "kbps": 24,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "opus",
+          "label": "Opus",
+          "src": "media/clip05/opus.flac",
+          "kbps": 36.718,
+          "rateSource": "container",
+          "encodedBytes": 91795
+        }
+      ]
+    },
+    {
+      "id": "clip07",
+      "title": "Who feat. IA",
+      "artist": "Spacelectro",
+      "genre": "Electronic vocals",
+      "duration": 20.0,
+      "sampleRate": 48000,
+      "channels": 2,
+      "variants": [
+        {
+          "id": "ref",
+          "label": "参考原声",
+          "src": "media/clip07/ref.flac",
+          "kbps": null,
+          "rateSource": "reference",
+          "encodedBytes": null
+        },
+        {
+          "id": "spectrostream",
+          "label": "SpectroStream",
+          "src": "media/clip07/spectrostream.flac",
+          "kbps": 16,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "same",
+          "label": "SAME-L INT8",
+          "src": "media/clip07/same.flac",
+          "kbps": 22.53,
+          "rateSource": "manifest",
+          "encodedBytes": null
+        },
+        {
+          "id": "encodec",
+          "label": "EnCodec · 2 × 12 kb/s",
+          "src": "media/clip07/encodec.flac",
+          "kbps": 24,
+          "rateSource": "nominal",
+          "encodedBytes": null
+        },
+        {
+          "id": "opus",
+          "label": "Opus",
+          "src": "media/clip07/opus.flac",
+          "kbps": 36.718,
+          "rateSource": "container",
+          "encodedBytes": 91795
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "sample_rate": 48000,
+  "total_samples": 960000,
+  "segments": [
+    {
+      "mode": "non_singing",
+      "audio_start": 0,
+      "audio_end": 84960,
+      "fade_in": 0,
+      "fade_out": 48000,
+      "st_frames": 46,
+      "same_frames": 20,
+      "chunks": {
+        "same": 0,
+        "st": 1
+      }
+    },
+    {
+      "mode": "singing",
+      "audio_start": 36960,
+      "audio_end": 313920,
+      "fade_in": 48000,
+      "fade_out": 48000,
+      "st_frames": 146,
+      "chunks": {
+        "xhe": 2,
+        "st": 3
+      }
+    },
+    {
+      "mode": "non_singing",
+      "audio_start": 265920,
+      "audio_end": 960000,
+      "fade_in": 48000,
+      "fade_out": 0,
+      "st_frames": 363,
+      "same_frames": 156,
+      "chunks": {
+        "same": 4,
+        "st": 5
+      }
+    }
+  ],
+  "kbps": 40.5732,
+  "total_bytes": 101433,
+  "mode": "auto"
+}
